@@ -1,4 +1,4 @@
-```markdown
+
 # Duplicati Backups
 
 This document guides you through the process of installing Duplicati from a .deb file, configuring it, and ensuring backups from Tipi Tricks are enabled.
@@ -93,7 +93,3 @@ This document guides you through the process of installing Duplicati from a .deb
 ## Conclusion
 
 You have now installed Duplicati, configured it to run on your system, enabled Tipi Tricks backups, and set up a backup job to store your data on a remote SFTP server. Regularly check your backups to ensure data integrity and adjust the settings as needed.
-
-```
-
-This document provides a step-by-step guide to installing and configuring Duplicati, editing necessary configuration files, enabling Tipi Tricks backups, and setting up a Duplicati backup job with examples for an SFTP server.
