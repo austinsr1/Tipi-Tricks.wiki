@@ -89,7 +89,3 @@ This document guides you through the process of installing Duplicati from a .deb
 6. **Save and Run the Backup**:
    - Save the backup configuration.
    - Run the backup job to ensure everything is set up correctly.
-
-## Conclusion
-
-You have now installed Duplicati, configured it to run on your system, enabled Tipi Tricks backups, and set up a backup job to store your data on a remote SFTP server. Regularly check your backups to ensure data integrity and adjust the settings as needed.
